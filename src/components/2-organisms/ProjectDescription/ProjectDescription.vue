@@ -43,7 +43,7 @@
 
 <script>
 export default {
-  name: 'ProjectDescriptionOrganism',
+  name: 'ProjectDescription',
   props: {},
   data() {
     return {};
