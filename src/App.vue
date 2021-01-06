@@ -1,14 +1,17 @@
 <template>
-    <div id="app">
+    <main>
         <router-view />
-        <portal-target name="modal" />
-    </div>
+    </main>
 </template>
 
 <script>
-import '~icons';
-
 export default {
-    name: 'App'
+    name: 'App',
+    props: {
+    },
+    setup(props, context) {
+        return {
+        };
+    }
 };
 </script>
