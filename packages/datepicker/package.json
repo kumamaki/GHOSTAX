@@ -1,7 +1,7 @@
 {
     "name": "@ghostax/datepicker",
     "packageName": "datepicker",
-    "version": "0.0.2",
+    "version": "0.1.01",
     "description": "Modern composition based datepicker for vue@3",
     "author": "kumamaki",
     "main": "dist/datepicker.cjs.js",
@@ -9,7 +9,6 @@
     "scripts": {
         "build": "NODE_ENV=production rollup -c",
         "build:watch": "NODE_ENV=development rollup -c --watch",
-        "dev": "NODE_ENV=development rollup -c --watch",
         "prepublishOnly": "agadoo"
     },
     "files": [
@@ -27,6 +26,7 @@
         "@babel/plugin-transform-runtime": "^7.12.1",
         "@babel/preset-env": "^7.12.1",
         "@babel/runtime": "^7.12.1",
+        "@ghostax/shared": "workspace:^0.0.0",
         "@rollup/plugin-babel": "^5.2.1",
         "@rollup/plugin-node-resolve": "^9.0.0",
         "@rollup/plugin-strip": "^2.0.0",
@@ -47,10 +47,11 @@
         "core-js": "^3.6.5",
         "date-fns": "^2.16.1",
         "date-fns-jalali": "^2.16.1-0",
+        "superstruct": "^0.13.3",
         "vue": "^3.0.2"
     },
     "bugs": {
-        "url": "https://github.com/kumamaki/taarix/issues"
+        "url": "https://github.com/kumamaki/ghostax/issues"
     },
     "homepage": "https://ghostax.netlify.app/",
     "keywords": [
@@ -63,5 +64,5 @@
         "jalali",
         "gregorian"
     ],
-    "license": "ISC"
+    "license": "WTFPL"
 }
